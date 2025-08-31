@@ -1,0 +1,459 @@
+.top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  padding: 0 10%;
+}
+.top-bar .logo {
+  padding: 10px;
+}
+.top-bar .logo a {
+  cursor: pointer;
+}
+.top-bar .menu {
+  text-align: center;
+}
+.top-bar .menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+.top-bar .menu ul li {
+  padding: 0 10px;
+  list-style: none;
+}
+.top-bar .menu ul li:hover {
+  cursor: pointer;
+  color: #FF5B35;
+}
+.top-bar .menu ul .download-app {
+  margin-right: 20px;
+  background: #FF5B35;
+  padding: 10px 30px;
+  color: #fff;
+  border-radius: 25px;
+}
+.top-bar .menu ul .download-app:hover {
+  background-color: #cf4417;
+  color: #e0e0e0;
+}
+
+.header-banner {
+  height: 50px;
+}
+.header-banner a {
+  display: block;
+  text-align: center;
+}
+.header-banner a img {
+  max-height: 75px;
+  width: 100%;
+}
+
+.main-content .main-section .section-1 {
+  background-color: #f5f7f7;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 25px 0 0;
+  align-items: center;
+  text-align: center;
+}
+.main-content .main-section .section-1 > div {
+  width: 50%;
+}
+.main-content .main-section .section-1 .right h3 {
+  font-size: 3.2rem;
+  line-height: 1.2;
+}
+.main-content .main-section .section-1 .right .btn-wrapper {
+  padding: 64px 0;
+  width: 100%;
+  justify-content: space-around;
+}
+.main-content .main-section .section-1 .right .btn-wrapper .btn-download {
+  text-decoration: none;
+  background-color: #000;
+  color: #fff;
+  padding: 25px;
+  font-size: 1.3rem;
+  border-radius: 40px;
+}
+.main-content .main-section .section-1 .right .btn-wrapper .btn-download:hover {
+  background-color: #272727;
+}
+.main-content .main-section .section-1 .right .btn-wrapper .btn-pwa {
+  text-decoration: none;
+  background-color: #fff;
+  color: #000;
+  border: #000 1px solid;
+  padding: 25px;
+  border-radius: 40px;
+  font-size: 1.3rem;
+  margin-right: 25px;
+}
+.main-content .main-section .section-1 .left .image {
+  padding: 10% 0 10% 20%;
+}
+.main-content .main-section .section-1 .left .image img {
+  width: 100%;
+  border-radius: 40px;
+}
+.main-content .main-section .section-services {
+  padding: 30px 10%;
+}
+.main-content .main-section .section-services h4 {
+  font-size: 2.5rem;
+}
+.main-content .main-section .section-services .service-list {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.main-content .main-section .section-services .service-list ul {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 50px 0 0 0;
+  width: 100%;
+  justify-content: space-around;
+}
+.main-content .main-section .section-services .service-list ul li {
+  width: 10%;
+  text-align: center;
+  list-style: none;
+}
+.main-content .main-section .section-services .service-list ul li a {
+  cursor: pointer;
+  text-decoration: none;
+}
+.main-content .main-section .section-services .service-list ul li a img {
+  width: 80%;
+}
+.main-content .main-section .section-services .service-list ul li a h6 {
+  color: #000;
+  font-size: 1.2rem;
+  line-height: 2;
+}
+.main-content .main-section .section-services .tab-content {
+  display: flex;
+  padding: 45px 0 0;
+  box-sizing: border-box;
+}
+.main-content .main-section .section-services .tab-content > div {
+  width: 50%;
+}
+.main-content .main-section .section-services .tab-content .right h3 {
+  font-size: 1.5rem;
+}
+.main-content .main-section .section-services .tab-content .right p {
+  box-sizing: border-box;
+  padding: 25px 0 0;
+  line-height: 1.5;
+  font-size: 1.5rem;
+  color: rgb(49, 49, 49);
+}
+.main-content .main-section .section-services .tab-content .left img {
+  width: 100%;
+}
+.main-content .main-section .section-2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.main-content .main-section .section-2 .right {
+  width: 40%;
+  padding-right: 10%;
+}
+.main-content .main-section .section-2 .right .image img {
+  width: 100%;
+}
+.main-content .main-section .section-2 .left {
+  width: 45%;
+  padding: 25px 5% 0 10%;
+  box-sizing: border-box;
+  gap: 49px;
+}
+.main-content .main-section .section-2 .left .content h4 {
+  font-size: 2rem;
+}
+.main-content .main-section .section-2 .left .content ul {
+  padding: 25px 10px 0 0;
+}
+.main-content .main-section .section-2 .left .content ul li {
+  line-height: 2;
+  font-size: 1.3rem;
+}
+.main-content .main-section .section-2 .left .btn-wrapper {
+  align-items: center;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 60px 0;
+}
+.main-content .main-section .section-2 .left .btn-wrapper .btn-register a {
+  text-decoration: none;
+  color: #fff;
+  background-color: #000;
+  padding: 20px;
+  border-radius: 40px;
+  font-size: 1.2rem;
+}
+.main-content .main-section .section-2 .left .btn-wrapper .btn-drivers {
+  align-items: center;
+}
+.main-content .main-section .section-2 .left .btn-wrapper .btn-drivers a {
+  text-decoration: none;
+  padding: 20px;
+  border-radius: 40px;
+  font-size: 1.2rem;
+  color: #000;
+}
+.main-content .main-section .section-3 {
+  display: flex;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+  padding: 10% 10%;
+}
+.main-content .main-section .section-3 > div {
+  width: 50%;
+}
+.main-content .main-section .section-3 .right-3 {
+  padding-left: 10%;
+  box-sizing: border-box;
+}
+.main-content .main-section .section-3 .right-3 .h3 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.main-content .main-section .section-3 .right-3 p {
+  font-size: 1.2rem;
+  line-height: 1.3;
+  padding: 5% 0 0 20%;
+}
+.main-content .main-section .section-3 .right-3 .btn-wrapper {
+  margin-top: 25px;
+  align-items: center;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 60px 0;
+}
+.main-content .main-section .section-3 .right-3 .btn-wrapper .btn-register a {
+  text-decoration: none;
+  color: #fff;
+  background-color: #000;
+  padding: 20px;
+  border-radius: 40px;
+  font-size: 1.2rem;
+}
+.main-content .main-section .section-3 .right-3 .btn-wrapper .btn-drivers {
+  align-items: center;
+}
+.main-content .main-section .section-3 .right-3 .btn-wrapper .btn-drivers a {
+  text-decoration: none;
+  padding: 20px;
+  border-radius: 40px;
+  font-size: 1.2rem;
+  color: #000;
+}
+.main-content .main-section .section-3 .left-3 {
+  box-sizing: border-box;
+}
+.main-content .main-section .section-3 .left-3 .image-3 img {
+  width: 100%;
+}
+.main-content .main-section .install-section {
+  padding: 60px 10%;
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  box-sizing: border-box;
+}
+.main-content .main-section .install-section .container {
+  box-sizing: border-box;
+  width: 100%;
+  border-radius: 24px;
+  justify-content: space-between;
+  display: flex;
+  background-color: #f9f0ec;
+}
+.main-content .main-section .install-section .container > div {
+  width: 50%;
+}
+.main-content .main-section .install-section .container .right {
+  align-items: center;
+}
+.main-content .main-section .install-section .container .right h4 {
+  font-size: 2rem;
+  padding: 10% 10% 5% 0;
+  font-weight: bold;
+}
+.main-content .main-section .install-section .container .right p {
+  font-size: 1.3rem;
+  line-height: 1.3;
+  padding: 0 10% 0 0;
+}
+.main-content .main-section .install-section .container .right .btn-wrapper-install {
+  padding: 5% 10% 0 0;
+}
+.main-content .main-section .install-section .container .right .btn-wrapper-install .tapsi-app {
+  cursor: pointer;
+  padding: 15px 20px;
+  font-size: 1.3rem;
+  border-radius: 35px;
+  background-color: #ff5722;
+  color: #fff;
+}
+.main-content .main-section .install-section .container .right .btn-wrapper-install .tapsi-app:hover {
+  background-color: #cf4417;
+}
+.main-content .main-section .install-section .container .right .btn-wrapper-install .drivers-app {
+  cursor: pointer;
+  padding: 15px 20px;
+  font-size: 1.3rem;
+  border-radius: 35px;
+  background-color: #fff;
+  margin-right: 16px;
+}
+.main-content .main-section .install-section .container .right .btn-wrapper-install .drivers-app:hover {
+  background-color: #e0e0e0;
+}
+.main-content .main-section .install-section .container .left img {
+  width: 100%;
+}
+.main-content .main-section .section-blogs {
+  padding: 10% 10%;
+  box-sizing: border-box;
+}
+.main-content .main-section .section-blogs h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  padding: 20px 0;
+}
+.main-content .main-section .section-blogs .container-posts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.main-content .main-section .section-blogs .container-posts a {
+  width: 33%;
+  padding: 0 5px;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+.main-content .main-section .section-blogs .container-posts a img {
+  width: 100%;
+  height: 40%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 25px;
+  padding: 5% 5%;
+  box-sizing: border-box;
+}
+.main-content .main-section .section-blogs .container-posts a h3 {
+  box-sizing: border-box;
+  padding: 5% 5%;
+  font-weight: bold;
+  font-size: 1.7rem;
+  line-height: 1.3;
+  color: #000;
+}
+.main-content .main-section .section-blogs .container-posts a p {
+  padding: 0 5%;
+  color: #9b9b9b;
+  font-size: 1.4rem;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.main-content .main-section .section-blogs .container-posts a:hover {
+  box-shadow: 0px 3px 8px #c1c1c1;
+}
+
+.main-footer {
+  background-color: #000;
+  padding: 5% 10%;
+  color: #fff;
+  display: block;
+  box-sizing: border-box;
+}
+.main-footer .footer-container {
+  box-sizing: border-box;
+  align-items: stretch;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.main-footer .footer-container .brand-col {
+  box-sizing: border-box;
+  width: 15%;
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+  margin-left: 20px;
+}
+.main-footer .footer-container .brand-col a {
+  height: 30px;
+  margin-bottom: 10px;
+}
+.main-footer .footer-container .brand-col h3 {
+  font-size: 13px;
+}
+.main-footer .footer-container .brand-col p {
+  line-height: 30px;
+  font-size: 12px;
+  color: #acacac;
+  margin-top: 15px;
+}
+.main-footer .footer-container .footer-col {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+  margin-left: 20px;
+  line-height: 30px;
+}
+.main-footer .footer-container .footer-col h6 {
+  line-height: 30px;
+  margin-bottom: 15px;
+  font-weight: 700;
+  font-size: 20px;
+}
+.main-footer .footer-container .footer-col a {
+  color: #fff;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: lighter;
+}
+.main-footer .footer-container .social-container {
+  justify-content: stretch;
+  box-sizing: border-box;
+}
+.main-footer .footer-container .social-container h3 {
+  font-size: 14px;
+  line-height: 30px;
+  margin-bottom: 10px;
+}
+.main-footer .footer-container .social-container .social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+.main-footer .footer-container .social-container .social-links a {
+  cursor: pointer;
+  margin-left: 15px;
+}
+.main-footer .footer-container .social-container .social-links a img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  height: 20px;
+  width: 20px;
+}/*# sourceMappingURL=style.css.map */
