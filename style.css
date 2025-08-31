@@ -5,12 +5,29 @@
   align-items: center;
   height: 60px;
   padding: 0 10%;
+  position: sticky;
+  z-index: 100;
+  top: 0;
+  background-color: #fff;
 }
 .top-bar .logo {
   padding: 10px;
 }
 .top-bar .logo a {
+  transition: all 0.3s;
   cursor: pointer;
+}
+.top-bar .logo a path:nth-child(1),
+.top-bar .logo a path:nth-child(2),
+.top-bar .logo a path:nth-child(3) {
+  transition: fill 0.3s;
+}
+.top-bar .logo a:hover svg path:nth-child(1),
+.top-bar .logo a:hover svg path:nth-child(2) {
+  fill: #FF5B35;
+}
+.top-bar .logo a:hover svg path:nth-child(3) {
+  fill: #000;
 }
 .top-bar .menu {
   text-align: center;
@@ -22,7 +39,7 @@
   align-items: center;
 }
 .top-bar .menu ul li {
-  padding: 0 10px;
+  padding: 0 15px;
   list-style: none;
 }
 .top-bar .menu ul li:hover {
@@ -31,18 +48,20 @@
 }
 .top-bar .menu ul .download-app {
   margin-right: 20px;
-  background: #FF5B35;
+  background: linear-gradient(91deg, #f73, #ff5722 50%, #e54917);
   padding: 10px 30px;
   color: #fff;
   border-radius: 25px;
 }
 .top-bar .menu ul .download-app:hover {
-  background-color: #cf4417;
+  background-color: #6e2007;
   color: #e0e0e0;
 }
 
 .header-banner {
   height: 50px;
+  position: sticky;
+  top: 60px;
 }
 .header-banner a {
   display: block;
@@ -203,6 +222,7 @@
 }
 .main-content .main-section .section-2 .left .btn-wrapper .btn-drivers {
   align-items: center;
+  display: flex;
 }
 .main-content .main-section .section-2 .left .btn-wrapper .btn-drivers a {
   text-decoration: none;
@@ -210,6 +230,10 @@
   border-radius: 40px;
   font-size: 1.2rem;
   color: #000;
+}
+.main-content .main-section .section-2 .left .btn-wrapper .btn-drivers i {
+  display: flex;
+  align-items: center;
 }
 .main-content .main-section .section-3 {
   display: flex;
@@ -252,6 +276,7 @@
 }
 .main-content .main-section .section-3 .right-3 .btn-wrapper .btn-drivers {
   align-items: center;
+  display: flex;
 }
 .main-content .main-section .section-3 .right-3 .btn-wrapper .btn-drivers a {
   text-decoration: none;
@@ -259,6 +284,10 @@
   border-radius: 40px;
   font-size: 1.2rem;
   color: #000;
+}
+.main-content .main-section .section-3 .right-3 .btn-wrapper .btn-drivers i {
+  display: flex;
+  align-items: center;
 }
 .main-content .main-section .section-3 .left-3 {
   box-sizing: border-box;

@@ -52,6 +52,7 @@ $theme-color-main :#FF5B35;
 
     .btn-drivers {
         align-items: center;
+        display: flex;
 
         a {
             text-decoration: none;
@@ -59,6 +60,10 @@ $theme-color-main :#FF5B35;
             border-radius: 40px;
             font-size: 1.2rem;
             color: #000;
+        }
+        i{
+            display: flex;
+            align-items: center;
         }
     }
 }
@@ -73,12 +78,37 @@ $theme-color-main :#FF5B35;
     align-items: center;
     height: 60px;
     padding: 0 10%;
-
+    position: sticky;
+    z-index: 100;
+    top:0;
+    background-color: #fff;
     .logo {
         padding: 10px;
 
         a {
+            transition: all 0.3s;
+
+            path:nth-child(1),
+            path:nth-child(2),
+            path:nth-child(3) {
+                transition: fill 0.3s;
+            }
+
             cursor: pointer;
+
+            &:hover {
+                svg {
+
+                    path:nth-child(1),
+                    path:nth-child(2) {
+                        fill: #FF5B35;
+                    }
+
+                    path:nth-child(3) {
+                        fill: #000;
+                    }
+                }
+            }
         }
     }
 
@@ -92,7 +122,7 @@ $theme-color-main :#FF5B35;
             align-items: center;
 
             li {
-                padding: 0 10px;
+                padding: 0 15px;
                 list-style: none;
 
                 &:hover {
@@ -103,13 +133,13 @@ $theme-color-main :#FF5B35;
 
             .download-app {
                 margin-right: 20px;
-                background: $theme-color-main;
+                background: linear-gradient(91deg,#f73,#ff5722 50%,#e54917);
                 padding: 10px 30px;
                 color: #fff;
                 border-radius: 25px;
 
                 &:hover {
-                    background-color: #cf4417;
+                    background-color: #6e2007;
                     color: #e0e0e0;
                 }
             }
@@ -118,8 +148,9 @@ $theme-color-main :#FF5B35;
 }
 
 .header-banner {
-    height: 50px;
-
+    height: 50px;  
+    position: sticky;
+    top:60px;
     a {
         display: block;
         text-align: center;
@@ -543,6 +574,7 @@ $theme-color-main :#FF5B35;
         .social-container {
             justify-content: stretch;
             box-sizing: border-box;
+
             h3 {
                 font-size: 14px;
                 line-height: 30px;
@@ -552,10 +584,12 @@ $theme-color-main :#FF5B35;
             .social-links {
                 display: flex;
                 flex-wrap: wrap;
-                justify-content: flex-start;  
+                justify-content: flex-start;
+
                 a {
                     cursor: pointer;
                     margin-left: 15px;
+
                     img {
                         object-fit: cover;
                         height: 20px;
